@@ -1,0 +1,266 @@
+/* =============================================
+   Superroom 超能力 — Dark Neon (Pink accent)
+   ============================================= */
+
+.superroom-container {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.superroom-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.superroom-body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+/* Daily picks */
+.daily-picks {
+  margin-bottom: 3rem;
+}
+
+.daily-picks h2 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 700;
+}
+
+.activated-count {
+  font-size: 0.8rem;
+  background: rgba(255, 45, 120, 0.12);
+  color: var(--neon-pink);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 45, 120, 0.3);
+  font-weight: 600;
+}
+
+.picks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.power-card {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.power-card:nth-child(1) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+.power-card:nth-child(2) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+.power-card:nth-child(3) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.25s both; }
+
+.power-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 45, 120, 0.3);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.power-card.activated {
+  background: rgba(191, 255, 0, 0.06);
+  border-color: var(--neon-lime);
+  box-shadow: var(--glow-lime);
+  animation: scaleIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.power-card h3 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.power-card .description {
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+  font-size: 0.92rem;
+}
+
+.power-card .example {
+  color: var(--neon-pink);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.power-card button {
+  width: 100%;
+  padding: 0.75rem;
+  background: var(--neon-pink);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+
+.power-card button:hover {
+  box-shadow: var(--glow-pink);
+  transform: translateY(-1px);
+}
+
+.power-card button:disabled {
+  background: rgba(191, 255, 0, 0.15);
+  color: var(--neon-lime);
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Photo strip divider */
+.section-photo-strip {
+  width: 100%;
+  height: 140px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.section-photo-strip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.55) saturate(1.4);
+  transition: transform 0.5s;
+}
+
+.section-photo-strip:hover img {
+  transform: scale(1.03);
+}
+
+/* All powers */
+.all-powers h2 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  padding: 0.45rem 1.1rem;
+  background: var(--bg-card);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-pill);
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.filter-buttons button:hover {
+  border-color: var(--neon-pink);
+  color: var(--text-primary);
+}
+
+.filter-buttons button.active {
+  background: var(--neon-pink);
+  color: white;
+  border-color: var(--neon-pink);
+}
+
+.powers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.power-card-small {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.power-card-small:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 45, 120, 0.25);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+.favorite-btn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  font-size: 1.3rem;
+  color: var(--text-muted);
+  padding: 0;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.15);
+  color: var(--neon-yellow);
+}
+
+.favorite-btn.favorited {
+  color: var(--neon-yellow);
+}
+
+.tags {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.tag {
+  font-size: 0.72rem;
+  padding: 0.2rem 0.6rem;
+  background: rgba(255, 45, 120, 0.1);
+  color: var(--neon-pink);
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+
+.power-card-small h3 {
+  font-size: 1rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.power-card-small p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.misunderstood {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.85rem;
+  color: var(--neon-pink);
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .superroom-body {
+    padding: 2rem 1.25rem 3rem;
+  }
+}

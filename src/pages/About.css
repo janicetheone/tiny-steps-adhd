@@ -1,0 +1,105 @@
+/* =============================================
+   About 关于 — Dark Neon (Orange accent)
+   ============================================= */
+
+.about-container {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.about-container .page-hero-content h1 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+}
+
+.about-body {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+/* Info cards */
+.about-section {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 1.25rem;
+  transition: border-color 0.3s;
+}
+
+.about-section:hover {
+  border-color: rgba(255, 140, 66, 0.2);
+}
+
+.about-section:nth-child(1) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+.about-section:nth-child(2) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+.about-section:nth-child(3) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.25s both; }
+.about-section:nth-child(4) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both; }
+
+/* Photo in section */
+.about-section .section-photo {
+  margin-bottom: 1.5rem;
+}
+
+.about-section h2 {
+  font-size: 1.15rem;
+  color: var(--neon-orange);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.about-section p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.about-section p:last-child {
+  margin-bottom: 0;
+}
+
+.about-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-section li {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.about-section li:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 6px;
+  height: 6px;
+  background: var(--neon-orange);
+  border-radius: 50%;
+}
+
+/* Disclaimer */
+.disclaimer {
+  border-left: 4px solid var(--neon-yellow);
+  background: rgba(255, 217, 61, 0.04);
+}
+
+.disclaimer h2 {
+  color: var(--neon-yellow);
+}
+
+@media (max-width: 768px) {
+  .about-body {
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .about-container .page-hero-content h1 {
+    font-size: 2rem;
+  }
+}

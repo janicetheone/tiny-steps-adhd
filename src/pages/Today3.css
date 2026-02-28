@@ -1,0 +1,184 @@
+/* =============================================
+   Today3 任务 — Dark Neon (Lime accent)
+   ============================================= */
+
+.today3-container {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.today3-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.today3-body {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+/* Task sections */
+.task-section {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  margin-bottom: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.task-section:nth-child(1) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+.task-section:nth-child(2) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+.task-section:nth-child(3) { animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.25s both; }
+
+.task-section.must {
+  border-left: 4px solid var(--neon-coral);
+}
+
+.task-section.nice {
+  border-left: 4px solid var(--neon-purple);
+}
+
+.task-section.later {
+  border-left: 4px solid var(--text-muted);
+}
+
+.task-section h2 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.count {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.task-input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.task-input-group input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.task-input-group input:disabled {
+  opacity: 0.4;
+}
+
+.task-section.must .task-input-group button {
+  padding: 0.75rem 1.25rem;
+  background: var(--neon-coral);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+}
+
+.task-section.nice .task-input-group button {
+  padding: 0.75rem 1.25rem;
+  background: var(--neon-purple);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+}
+
+.task-section.later .task-input-group button {
+  padding: 0.75rem 1.25rem;
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+}
+
+.task-input-group button:hover {
+  transform: translateY(-1px);
+}
+
+.task-input-group button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.limit-hint {
+  font-size: 0.85rem;
+  color: var(--neon-orange);
+  margin-bottom: 1rem;
+}
+
+.task-list {
+  list-style: none;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.4rem;
+  transition: all 0.2s;
+}
+
+.task-list li.done {
+  opacity: 0.5;
+}
+
+.task-list li.done span {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.task-list input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--neon-lime);
+}
+
+.task-list span {
+  flex: 1;
+  color: var(--text-secondary);
+}
+
+.delete-btn {
+  width: 26px;
+  height: 26px;
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  line-height: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-btn:hover {
+  background: rgba(255, 107, 107, 0.15);
+  color: var(--neon-coral);
+}
+
+@media (max-width: 768px) {
+  .today3-body {
+    padding: 2rem 1.25rem 3rem;
+  }
+}

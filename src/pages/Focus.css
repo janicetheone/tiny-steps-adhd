@@ -1,0 +1,260 @@
+/* =============================================
+   Focus 专注 — Dark Neon (Purple accent)
+   ============================================= */
+
+.focus-container {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.focus-body {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.focus-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.focus-input {
+  width: 100%;
+  padding: 1rem 1.25rem;
+  font-size: 1rem;
+  border: 2px solid rgba(139, 92, 246, 0.3);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both;
+}
+
+.focus-input:focus {
+  border-color: var(--neon-purple);
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+.duration-selector {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.duration-btn {
+  padding: 0.75rem 1.5rem;
+  background: var(--bg-card);
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.duration-btn:hover {
+  border-color: var(--neon-purple);
+  color: var(--text-primary);
+}
+
+.duration-btn.active {
+  background: var(--neon-purple);
+  color: white;
+  border-color: var(--neon-purple);
+  box-shadow: var(--glow-purple);
+}
+
+.start-btn {
+  width: 100%;
+  padding: 1.15rem;
+  background: var(--neon-lime);
+  color: #0a0a0a;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: 1.1rem;
+  font-weight: 700;
+  animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+}
+
+.start-btn:hover {
+  box-shadow: var(--glow-lime);
+  transform: translateY(-2px);
+}
+
+/* Focusing state — hero with timer */
+.focusing .page-hero-content {
+  justify-content: center;
+  padding: 2rem;
+}
+
+.focus-task {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--neon-purple);
+  margin-bottom: 1rem;
+}
+
+.timer {
+  font-size: 5.5rem;
+  color: var(--text-primary);
+  font-weight: 200;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 60px rgba(139, 92, 246, 0.4);
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.timer-controls button {
+  padding: 0.7rem 1.8rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-pill);
+  color: var(--text-secondary);
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}
+
+.timer-controls button:hover {
+  border-color: var(--neon-purple);
+  color: var(--text-primary);
+  box-shadow: var(--glow-purple);
+}
+
+/* Body double */
+.body-double {
+  text-align: center;
+  padding: 2rem;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.breathing-circle {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--neon-purple), var(--neon-pink));
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  animation: breathe 4s ease-in-out infinite;
+}
+
+/* Distraction */
+.distraction-section {
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.distraction-section h3 {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.distraction-input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.distraction-input-group input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+}
+
+.distraction-input-group button {
+  padding: 0.75rem 1.25rem;
+  background: var(--neon-purple);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+}
+
+.distraction-input-group button:hover {
+  box-shadow: var(--glow-purple);
+}
+
+.distraction-list {
+  list-style: none;
+}
+
+.distraction-list li {
+  padding: 0.75rem;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
+  border-left: 3px solid var(--neon-purple);
+}
+
+/* Complete state */
+.complete .page-hero-content h1 {
+  font-size: 2rem;
+}
+
+.complete-sub {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.complete-actions {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.complete-actions button {
+  padding: 1rem;
+  border-radius: var(--radius-pill);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.complete-actions button:first-child {
+  background: var(--neon-lime);
+  color: #0a0a0a;
+  border: none;
+}
+
+.complete-actions button:first-child:hover {
+  box-shadow: var(--glow-lime);
+  transform: translateY(-2px);
+}
+
+.complete-actions button:last-child {
+  background: var(--bg-card);
+  border: 2px solid rgba(139, 92, 246, 0.3);
+  color: var(--neon-purple);
+}
+
+.complete-actions button:last-child:hover {
+  border-color: var(--neon-purple);
+  box-shadow: var(--glow-purple);
+}
+
+@media (max-width: 768px) {
+  .focus-body {
+    padding: 2rem 1.25rem 3rem;
+  }
+  .timer {
+    font-size: 4rem;
+  }
+}
